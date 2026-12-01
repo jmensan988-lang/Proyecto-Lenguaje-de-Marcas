@@ -6,12 +6,12 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4; 
+  background-color: white; 
   color: black;
 }
 
 header {
-  background-color: #1a252f; 
+  background-color: cornflowerblue; 
   color: white;
   padding: 15px 30px;
   display: flex;
@@ -59,9 +59,9 @@ article img {
 }
 
 footer {
-  background-color: black;
+  background-color: cornflowerblue;
   color: white;
-  text-align: center;
+  text-align: flex-end;
   padding: 15px;
   margin-top: 30px;
 }
