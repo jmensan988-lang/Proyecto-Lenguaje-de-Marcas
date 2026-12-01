@@ -6,12 +6,12 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: white;
+  background-color: #f4f4f4; 
   color: black;
 }
 
 header {
-  background-color: white;
+  background-color: #1a252f; 
   color: white;
   padding: 15px 30px;
   display: flex;
@@ -50,6 +50,7 @@ article {
   padding: 20px;
   margin-top: 15px;
   border-radius: 8px;
+  border: 1px solid #ddd;
 }
 
 article img {
