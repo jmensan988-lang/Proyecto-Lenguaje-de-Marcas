@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para proponer una carta nueva al catálogo con validación nativa HTML5.">
+    <title>Propuesta - API de Clash Royale</title>
+</head>
+<body>
+    <a href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header>
+        <h1>Cartas de Clash Royale</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Portada</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="comparativa.html">Comparativa</a></li>
+                <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+                <li><a href="propuesta.html" aria-current="page">Propuesta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+        <h2>Proponer una carta al catálogo</h2>
+        <p>Rellena los campos para sugerir una carta nueva. Los campos marcados con <strong>*</strong> son obligatorios.</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Identificación y clasificación</legend>
+
+                <p>
+                    <label for="nombre-carta">Nombre de la carta * : </label>
+                    <input type="text" id="nombre-carta" name="nombre" required minlength="2" maxlength="40">
+                </p>
+
+                <p>
+                    <label for="tipo-carta">Tipo principal * :</label>
+                    <select id="tipo-carta" name="tipo" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Tropa">Tropa</option>
+                        <option value="Hechizo">Hechizo</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="rareza-carta">Rareza * :</label>
+                    <select id="rareza-carta" name="rareza" required>
+                        <option value="">Selecciona una rareza</option>
+                        <option value="Común">Común</option>
+                        <option value="Rara">Rara</option>
+                        <option value="Épica">Épica</option>
+                        <option value="Legendaria">Legendaria</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Estadísticas y fecha</legend>
+
+                <p>
+                    <label for="coste-elixir">Coste de elixir * : </label>
+                    <input type="number" id="coste-elixir" name="elixirCost" required min="1" max="10" step="1">
+                </p>
+
+                <p>
+                    <label for="dps-carta">Daño por segundo base (DPS): </label>
+                    <input type="number" id="dps-carta" name="dps" min="0" max="2000" step="1">
+                </p>
+
+                <p>
+                    <label for="fecha-lanzamiento">Fecha de lanzamiento: </label>
+                    <input type="date" id="fecha-lanzamiento" name="releaseDate" min="2016-01-01" max="2026-12-31">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Imagen y descripción</legend>
+
+                <p>
+                    <label for="url-imagen">URL de la imagen: </label>
+                    <input type="url" id="url-imagen" name="image" placeholder="https://ejemplo.org/carta.png">
+                </p>
+
+                <p>
+                    <label for="resumen-carta">Descripción de la carta * : </label>
+                    <textarea id="resumen-carta" name="summary" required minlength="15" maxlength="300" rows="4"></textarea>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Enviar propuesta</button>
+            </p>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - API de Clash Royale.</p>
+    </footer>
+</body>
+</html>
