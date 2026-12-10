@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Información sobre la API de origen, peticiones realizadas y ejemplo real de transformación de JSON a HTML.">
+    <title>Sobre los datos · API de Clash Royale</title>
+</head>
+<body>
+    <a href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header>
+        <h1>Cartas de Clash Royale</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Portada</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="comparativa.html">Comparativa</a></li>
+                <li><a href="sobre-los-datos.html" aria-current="page">Sobre los datos</a></li>
+                <li><a href="propuesta.html">Propuesta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+        <section>
+            <h2>El Origen, el mantenimiento y la atribución</h2>
+            <dl>
+                <dt>Nombre de la fuente</dt>
+                <dd>https://royaleapi.com/</dd>
+
+                <dt>Mantenimiento y documentación</dt>
+                <dd>Documentación de la API y datos de referencia del juego</dd>
+
+                <dt>Licencia y atribución</dt>
+                <dd>Los nombres, los iconos y los datos pertenecen a los creadores.</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Transformación de JSON a HTML</h2>
+            <p>Aquí se muestra un fragmento real del objeto correspondiente a <strong>Caballero</strong> en <code>datos/cartas.json</code> y su representación en HTML en la ficha.</p>
+
+            <h3>Fragmento JSON</h3>
+            <pre><code>{
+  "id": "caballero",
+  "name": "Caballero",
+  "type": "Tropa",
+  "rarity": "Común",
+  "elixirCost": 3,
+  "hitpoints": 1766,
+  "dps": 159,
+  "releaseDate": "2016-01-04",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMiMKZidzydtsMY16d0Q_vVhp_i1kTbz5MuAPrL_U7ZA&s=10",
+  "summary": "Es una carta cuerpo a cuerpo muy equilibrada en la salud y el daño que tiene."
+}</code></pre>
+
+            <h3>Conversión a HTML</h3>
+            <pre><code>&lt;article&gt;
+  &lt;h2&gt;ElCaballero&lt;/h2&gt;
+  &lt;p&gt;Es una carta cuerpo a cuerpo muy equilibrada en la salud y el daño que tiene.&lt;/p&gt;
+  &lt;dl&gt;
+    &lt;dt&gt;Coste de elixir&lt;/dt&gt;
+    &lt;dd&gt;3 de elixir&lt;/dd&gt;
+    &lt;dt&gt;Fecha de lanzamiento&lt;/dt&gt;
+    &lt;dd&gt;&lt;time datetime="2016-01-04"&gt;4 de enero de 2016&lt;/time&gt;&lt;/dd&gt;
+  &lt;/dl&gt;
+&lt;/article&gt;</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - API de Clash Royale.</p>
+    </footer>
+</body>
+</html>
