@@ -3,73 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Guía y catálogo oficial de cartas de Clash Royale basado en los datos de la API oficial.">
-    <title>API de Clash Royale - Portada</title>
-    <link rel="stylesheet" href="styles-index.css">
+    <meta name="description" content="Portada del catálogo de cartas de Clash Royale construido a partir de datos JSON de la API.">
+    <title>Portada - API de Clash Royale</title>
 </head>
 <body>
-    <a href="#contenido-principal">Ir al contenido principal</a>
+    <a href="#contenido-principal">Saltar al contenido principal</a>
 
     <header>
-        <h1>API de Clash Royale</h1>
+        <h1>Cartas de Clash Royale</h1>
         <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html" aria-current="page">Portada</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
                 <li><a href="comparativa.html">Comparativa</a></li>
                 <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
-                <li><a href="propuesta.html">Propuestas</a></li>
+                <li><a href="propuesta.html">Propuesta</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="contenido-principal">
         <section>
-            <h2>Bienvenido a la API de Clash Royale</h2><br>
-            <p>Este sitio web recopila información detallada, estadísticas y fichas técnicas de las cartas del videojuego de estrategia Clash Royale. Todos los datos expuestos se obtienen directamente de consultas de la API oficial del juego.</p>
+            <h2>Qué es este sitio y de dónde salen los datos</h2>
+            <p>Este sitio tiene toda la información sobre algunas de las cartas de Clash Royale a partir de los datos de la API oficial.</p>
         </section>
 
         <section>
-            <h2>Cartas Destacadas</h2><br>
-            <p>Aquí encontrarás una selección de algunas de las cartas más usadas del juego:</p>
-            
+            <h2>Cartas destacadas</h2>
+            <p>Aquí vas a encontrar las 3 cartas más usadas del juego:</p>
+
             <article>
-                <h3>Caballero</h3><br>
+                <h3>Caballero</h3>
                 <figure>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMiMKZidzydtsMY16d0Q_vVhp_i1kTbz5MuAPrL_U7ZA&s=10" alt="Imagen del caballero." width="300" height="300">
-                    <figcaption>El Caballero, una carta cuerpo a cuerpo.</figcaption><br>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMiMKZidzydtsMY16d0Q_vVhp_i1kTbz5MuAPrL_U7ZA&s=10" alt="Imagen del Caballero" width="200" height="200">
+                    <figcaption>Tropa cuerpo a cuerpo.</figcaption>
                 </figure>
-                <p><strong>Tipo:</strong> Tropa</p><br>
-                <p><strong>Coste de elixir:</strong> 3</p><br>
-                <p><a href="fichas/caballero.html">Ver ficha completa del Caballero</a></p>
+                <dl>
+                    <dt>Tipo</dt>
+                    <dd>Tropa</dd>
+                    <dt>Coste</dt>
+                    <dd>3 de elixir</dd>
+                </dl>
+                <p><a href="fichas/caballero.html">Ver ficha del Caballero</a></p>
             </article>
 
             <article>
-                <h3>Arqueras</h3><br>
+                <h3>Arqueras</h3>
                 <figure>
-                    <img src="https://static.wikia.nocookie.net/clash-royale-esp/images/2/2b/Arqueras_2.webp/revision/latest?cb=20231001191613&path-prefix=es" alt="Imagen de las arqueras." width="300" height="300">
-                    <figcaption>2 arqueras que atacan a distancia.</figcaption><br>
+                    <img src="https://static.wikia.nocookie.net/clash-royale-esp/images/2/2b/Arqueras_2.webp/revision/latest?cb=20231001191613&path-prefix=es" alt="Imagen de las arqueras" width="200" height="200">
+                    <figcaption>Tropa a distancia.</figcaption>
                 </figure>
-                <p><strong>Tipo:</strong> Tropa</p><br>
-                <p><strong>Coste de elixir:</strong> 3</p><br>
-                <p><a href="fichas/arqueras.html">Ver ficha completa de las Arqueras</a></p>
+                <dl>
+                    <dt>Tipo</dt>
+                    <dd>Tropa</dd>
+                    <dt>Coste</dt>
+                    <dd>3 de elixir</dd>
+                </dl>
+                <p><a href="fichas/arqueras.html">Ver ficha de las Arqueras</a></p>
             </article>
 
             <article>
-                <h3>Bola de Fuego</h3><br>
+                <h3>Bola de Fuego</h3>
                 <figure>
-                    <img src="https://static.wikia.nocookie.net/clash-royale-esp/images/c/c4/Bola_de_Fuego.png/revision/latest?cb=20160617043512&path-prefix=es" alt="IImagen de la bola de fuego" width="300" height="300">
-                    <figcaption>Hechizo de área.</figcaption><br>
+                    <img src="https://static.wikia.nocookie.net/clash-royale-esp/images/c/c4/Bola_de_Fuego.png/revision/latest?cb=20160617043512&path-prefix=es" alt="Imagen de la Bola de Fuego" width="200" height="200">
+                    <figcaption>Hechizo de daño en área y de empuje.</figcaption>
                 </figure>
-                <p><strong>Tipo:</strong> Hechizo</p><br>
-                <p><strong>Coste de elixir:</strong> 4</p><br>
-                <p><a href="fichas/bola-de-fuego.html">Ver ficha completa de la Bola de Fuego</a></p>
+                <dl>
+                    <dt>Tipo</dt>
+                    <dd>Hechizo</dd>
+                    <dt>Coste</dt>
+                    <dd>4 de elixir</dd>
+                </dl>
+                <p><a href="fichas/bola-de-fuego.html">Ver ficha de la Bola de Fuego</a></p>
             </article>
+        </section>
+
+        <section>
+            <h2>Audio temático del juego</h2>
+            <p>Aquí vas a poder escuchar la música temática del juego: </p>
+            <audio controls>
+                <source src="" type="audio/mpeg">
+            </audio>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026. API de Clash Royale.</p>
+        <p>2026 - API de Clash Royale</p>
     </footer>
 </body>
 </html>
