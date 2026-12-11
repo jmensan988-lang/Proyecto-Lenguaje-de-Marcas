@@ -16,7 +16,7 @@ El trabajo es una API sobre algunas cartas de **Clash Royale** . Lo he hecho con
 - Fichas (`arqueras.html`, `bola-de-fuego.html`, `caballero.html`): Muestran la descripción, `<figure>` con `<figcaption>` y `<dl>` con su tipo, su rareza, su coste de elixir, sus puntos de salud base (`PS`), su daño por segundo base (`DPS`) y la fecha de su lanzamiento (`<time datetime="2016-01-04">`).
 - `comparativa.html`: Aquí hay una tabla comparativa con ocho cartas de la API. Además, se hacen medias y resúmenes entre estas.
 - `sobre-los-datos.html`: Explica el origen, el mantenimiento y la atribución, y compara un fragmento JSON con su conversión a html.
-- `propuesta.html`: Formulario con tres `<fieldset>` (`Identificación y clasificación`, `Estadísticas y fecha`, `Imagen y descripción`), campos obligatorios marcados con `*` y validación html (`required`, `minlength`, `maxlength`, `min`, `max`, `step`, `type="url"` y `type="date"`).
+- `propuesta.html`: Formulario con tres `<fieldset>` (`Identificación y clasificación`, `Estadísticas y fecha`, `Imagen y descripción`), los campos obligatorios están marcados con `*` y la validación html (`required`, `minlength`, `maxlength`, `min`, `max`, `step`, `type="url"` y `type="date"`).
 
 ## El css de la API
 
