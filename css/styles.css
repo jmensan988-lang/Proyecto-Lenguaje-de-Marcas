@@ -84,6 +84,10 @@ section > h3 + p {
   font-weight: bold;
 }
 
+h2 ~ p {
+  margin-top: 0.5rem;
+}
+
 .tarjeta {
   background-color: var(--color-superficie);
   padding: calc(var(--espacio) * 1.25);
