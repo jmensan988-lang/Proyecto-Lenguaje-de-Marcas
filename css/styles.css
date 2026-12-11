@@ -84,17 +84,29 @@ section > h3 + p {
   font-weight: bold;
 }
 
-article {
+.tarjeta {
   background-color: var(--color-superficie);
   padding: calc(var(--espacio) * 1.25);
   margin-top: var(--espacio);
   border-radius: var(--radio);
   border: 1px solid var(--color-borde);
+
+  &:hover {
+    border-color: var(--color-acento);
+  }
 }
 
-article img {
+.tarjeta--destacada {
+  border-width: 2px;
+  border-color: var(--color-primario);
+}
+
+.tarjeta__imagen {
   width: 6.25rem;
   height: auto;
+  display: block;
+  max-width: 100%;
+  border-radius: var(--radio);
 }
 
 footer {
