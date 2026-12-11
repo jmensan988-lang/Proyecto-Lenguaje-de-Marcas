@@ -133,6 +133,64 @@ tbody tr:nth-child(even) {
   background-color: var(--color-fondo);
 }
 
+fieldset {
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: var(--espacio);
+  margin-bottom: var(--espacio);
+  background-color: var(--color-superficie);
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  max-width: 30rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: inherit;
+}
+
+input[type="url"] {
+  border-style: dashed;
+}
+
+input:required:valid,
+select:required:valid,
+textarea:required:valid {
+  border-color: hsl(160 60% 40%);
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: hsl(355 75% 48%);
+}
+
+button[type="submit"] {
+  background-color: var(--color-primario);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radio);
+  padding: 0.625rem 1.25rem;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--color-acento);
+  }
+}
+
 footer {
   background-color: var(--color-primario);
   color: #ffffff;
