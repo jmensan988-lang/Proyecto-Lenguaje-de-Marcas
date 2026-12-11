@@ -79,6 +79,11 @@ section {
   margin-bottom: calc(var(--espacio) * 2);
 }
 
+section > h2 + p,
+section > h3 + p {
+  font-weight: bold;
+}
+
 article {
   background-color: var(--color-superficie);
   padding: calc(var(--espacio) * 1.25);
