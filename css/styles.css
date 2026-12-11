@@ -6,12 +6,12 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: white; 
+  background-color: white;
   color: black;
 }
 
 header {
-  background-color: cornflowerblue; 
+  background-color: cornflowerblue;
   color: white;
   padding: 15px 30px;
   display: flex;
@@ -50,7 +50,7 @@ article {
   padding: 20px;
   margin-top: 15px;
   border-radius: 8px;
-  border: 1px white;
+  border: 1px solid #cbd5e1;
 }
 
 article img {
@@ -61,79 +61,7 @@ article img {
 footer {
   background-color: cornflowerblue;
   color: white;
-  text-align: flex-end;
+  text-align: right;
   padding: 15px;
   margin-top: 30px;
-}
-
-@media (prefers-color-scheme: dark){
-  :root{
-    --color-primary: ;
-    --bg-primary: ;
-
-    --color-secondary: ;
-    --bg-secondary: ;
-  }
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background-color: white; 
-  color: black;
-}
-
-header {
-  background-color: cornflowerblue; 
-  color: white;
-  padding: 15px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-article img {
-  width: 100px;
-  height: auto;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background-color: white; 
-  color: black;
-}
-
-
-footer {
-  background-color: cornflowerblue;
-  color: white;
-  text-align: flex-end;
-  padding: 15px;
-  margin-top: 30px;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background-color: white; 
-  color: black;
-}
-
-header {
-  background-color: cornflowerblue; 
-  color: white;
-  padding: 15px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
 }
