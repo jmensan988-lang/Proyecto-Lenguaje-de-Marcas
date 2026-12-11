@@ -4,6 +4,17 @@
   padding: 0;
 }
 
+:root {
+  --color-primario: cornflowerblue;
+  --color-acento: #3b69b8;
+  --color-fondo: #ffffff;
+  --color-superficie: #f8fafc;
+  --color-texto: #1e293b;
+  --color-borde: #cbd5e1;
+  --radio: 0.5rem;
+  --espacio: 1rem;
+}
+
 body {
   font-family: Arial, sans-serif;
   background-color: #ffffff;
