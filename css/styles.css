@@ -33,6 +33,11 @@ body {
   line-height: 1.5;
 }
 
+:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 2px;
+}
+
 header {
   background-color: var(--color-primario);
   color: #ffffff;
@@ -56,6 +61,12 @@ nav a {
   color: #ffffff;
   text-decoration: none;
   font-size: 1rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radio);
+}
+
+nav a:hover {
+  background-color: var(--color-acento);
 }
 
 main {
