@@ -109,6 +109,30 @@ section > h3 + p {
   border-radius: var(--radio);
 }
 
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--espacio);
+  background-color: var(--color-superficie);
+  display: block;
+  overflow-x: auto;
+}
+
+th, td {
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--color-borde);
+  text-align: left;
+}
+
+thead th {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--color-fondo);
+}
+
 footer {
   background-color: var(--color-primario);
   color: #ffffff;
