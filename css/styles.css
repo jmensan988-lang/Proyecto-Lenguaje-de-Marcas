@@ -191,6 +191,23 @@ button[type="submit"] {
   }
 }
 
+pre {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: var(--espacio);
+  overflow-x: auto;
+  margin-top: 0.5rem;
+}
+
+code {
+  font-family: monospace;
+}
+
+a[href^="https://"]::after {
+  content: " ↗";
+}
+
 footer {
   background-color: var(--color-primario);
   color: #ffffff;
